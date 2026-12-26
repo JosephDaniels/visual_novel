@@ -1,0 +1,98 @@
+{
+  "start": [
+    {
+      "type": "say",
+      "who": "",
+      "text": "Replace this with your own story."
+    },
+    {
+      "type": "say",
+      "who": "Sam",
+      "text": "Oh. I didn't hear you come in."
+    },
+    {
+      "type": "menu",
+      "choices": [
+        {
+          "text": "Sorry. I should have knocked.",
+          "goto": "polite",
+          "when": "",
+          "do": "trust+=1"
+        },
+        {
+          "text": "Who are you?",
+          "goto": "blunt",
+          "when": "",
+          "do": ""
+        }
+      ]
+    }
+  ],
+  "polite": [
+    {
+      "type": "say",
+      "who": "Sam",
+      "text": "It's all right. Sit down."
+    },
+    {
+      "type": "jump",
+      "goto": "later"
+    }
+  ],
+  "blunt": [
+    {
+      "type": "say",
+      "who": "Sam",
+      "text": "I could ask you the same thing."
+    },
+    {
+      "type": "jump",
+      "goto": "later"
+    }
+  ],
+  "later": [
+    {
+      "type": "if",
+      "when": "trust>=1",
+      "goto": "warm"
+    },
+    {
+      "type": "say",
+      "who": "Sam",
+      "text": "You can't stay long."
+    }
+  ],
+  "warm": [
+    {
+      "type": "say",
+      "who": "Sam",
+      "text": "Stay as long as you like."
+    }
+  ],
+  "test": [
+    {
+      "type": "say",
+      "who": "bobby",
+      "text": "what the hell?!"
+    },
+    {
+      "type": "say",
+      "who": "jonny",
+      "text": "it a trap"
+    },
+    {
+      "type": "say",
+      "who": "bobby",
+      "text": "no way"
+    },
+    {
+      "type": "say",
+      "who": "( Inside your head )",
+      "text": "You think these guys might be nuts."
+    },
+    {
+      "type": "do",
+      "do": ""
+    }
+  ]
+}
